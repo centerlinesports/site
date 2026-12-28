@@ -67,8 +67,9 @@ ONLY='Playbook' node smoke.mjs   # only the tests whose names match this regex
 | `ANDROID=1` | Android phones and a tablet |
 | `WEBGL=1` | Chromium: really runs the 3D checks. Use it for any 3D change |
 
-- In `shared/planner/tests/`: `old-plans.mjs` (old saved plans still open) and `link-safety.mjs`
-  (booby-trapped links run no code).
+- In `shared/planner/tests/`: `old-plans.mjs` (old saved plans still open), `link-safety.mjs`
+  (booby-trapped links run no code) and `exchange.mjs` (the drill exchange in every sport, with the
+  real Worker code and a pretend GitHub).
 - Workers: `node workers/drill-exchange/test.mjs` and `node workers/sync-code/test.mjs`.
 - Rink Rally: `npm test` in `rink-rally/`.
 - CI picks tests by what changed ("What CI runs" in `shared/README.md`). A change in `shared/` runs

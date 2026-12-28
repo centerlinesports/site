@@ -80,7 +80,7 @@ cats=[
 ('Starter drills','230 ready-made drills across the seven sports, drawn, animated and with coaching notes.',''),
 ('Your own library','Save a drill, tag it, search it, and add it to any plan.',''),
 ('Last run and best rated','See when you last ran a drill, and sort by the ones that worked.',''),
-('Drill exchange','Browse, copy and share drills with other coaches, with no account. Report a problem drill.',C+S('Hockey')+S('Basketball')+S('Volleyball')),
+('Drill exchange','Browse, copy and share drills with other coaches, with no account. Report a problem drill.',C),
 ]),
 ('Practice plans','A plan is one practice, with its drills in order.',[
 ('New plan','Start blank, from your own template, from a ready-made outline, or from a starter practice.',''),

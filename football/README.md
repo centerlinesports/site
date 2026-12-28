@@ -66,6 +66,7 @@
 - **Drill library** with tags, search, and run history, to reuse drills in any plan
 - **Share a whole plan by link** (⋯ → 🔗 Share → Share plan link): the practice opens in any browser with a preview of every drill, then ▶︎ Open and play, with Keep / Remove. No file, account or server: the plan rides in the link
 - **Share a drill by link** (no file needed), and open links other coaches send
+- **🌐 Drill exchange:** copy drills other coaches shared, and share your own with every coach (no account; 🔵 Coach and 🟣 Pro). The list is `/exchange/football.json`, written by the relay in `/workers/drill-exchange/`
 - **Video** of a drill's animation (MP4) to send to players
 - **Sync between devices**, encrypted on the device, with both versions kept when two devices edit the same plan. Settings → Data & sync has 🟢 **Simple** (🔢 sync code with no account, ☁️ iCloud Drive file, 📁 manual export/import) and 🛠 **Advanced** (🐙 GitHub Gist, your own sync server)
 - **📤 Send to team:** the plan as a link, the one-page PDF, or one video of every drill playing (title card, a card per drill, then the drill), sent from the Share sheet with a message (Messages, Mail, team chat); ⬇︎ Save on browsers that can't share files (`/shared/planner/send.js`)
@@ -138,6 +139,7 @@ On Android, open the app link in Chrome and tap **⋮ → Add to Home screen** (
 - **File format.** Exports are JSON with `app: "FootballPracticePlanner"` and `version: 2`. 
 - **Drill links** pack the drill into compressed base64url after `#drill=`, so it never reaches a server. Roster names are left out.
 - **CI:** `.github/workflows/football-tests.yml` runs the smoke tests in Chromium and WebKit, on the built file and the modules, on every PR that touches `football/`.
+- **🌐 Drill exchange** (`/shared/planner/exchange.js`, football opts in from `main.js`). The same code as hockey's: the list is the static file `/exchange/football.json`, cached in localStorage `cls.exchange.football`, and shares and reports go to the Cloudflare Worker in `/workers/drill-exchange/` (its `SPORTS` list includes football), which cleans each drill with `cleanPacked()` and commits it to that file. Every drill from the exchange is cleaned again by `/shared/planner/drillclean.js` before it is drawn. Details are in the hockey README and the Worker's README.
 
 ## Tests
 

@@ -400,6 +400,9 @@ export function openHelp(){
 // Newest first. Shared by every sport, so the wording uses TERM (rink/field, puck/ball).
 // only:'<sport id>' limits an entry to one sport's What's new.
 export const CHANGES=[
+  {v:'2026.12.28.2',items:()=>['soccer','football','lacrosse','baseball'].includes(SPORT.id)?[
+    '🌐 Drill exchange: 📚 Library now has a 🌐 Exchange tab with drills other coaches shared. Search, filter by age group and skill, and copy any of them into your plan or library, free.',
+    '🌐 Share your own drill with every coach: ☰ → This drill → 🌐 Share to exchange. Add your name and team if you like; your plans, roster and player names are never shared.']:[]},
   {v:'2026.12.28.1',items:()=>[
     '🔧 Behind the scenes: our files moved to a new home. Your plans and everything you use stay the same.']},
   {v:'2026.12.23.10',only:'hockey',items:()=>[

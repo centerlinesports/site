@@ -23,7 +23,7 @@ import { pathToFileURL } from 'node:url';
 export const SPORTS = ['hockey', 'soccer', 'football', 'basketball', 'lacrosse', 'baseball', 'volleyball'];
 const MENU = 'shared/planner/menu.js';
 const SETUP = /^\.github\/(scripts\/|workflows\/planner-tests\.yml$)/;
-const OLD_PLANS_ONLY = /^shared\/planner\/tests\/(old-plans\/|(old-plans|make-old-plans|link-safety|serve)\.mjs$)/;
+const OLD_PLANS_ONLY = /^shared\/planner\/tests\/(old-plans\/|(old-plans|make-old-plans|link-safety|exchange|serve)\.mjs$)/;
 const isNote = p => /\.md$/.test(p) && !/HOW-TO-USE\.md$/.test(p); // HOW-TO-USE.md becomes the in-app guide
 
 // The text without the What's new entries that only other sports show.
