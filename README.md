@@ -2,7 +2,7 @@
 
 **Live site:** https://centerlinesports.app
 
-Free practice planners, playbooks and stats apps for coaches and players. They run in the browser on iPhone, iPad, Android, Mac and Windows PC, work offline once opened, and keep each coach's plans on their own device (with export and import).
+Free practice planners and playbooks for coaches and players. They run in the browser on iPhone, iPad, Android, Mac and Windows PC, work offline once opened, and keep each coach's plans on their own device (with export and import).
 
 | App | Open it |
 |---|---|
@@ -13,8 +13,9 @@ Free practice planners, playbooks and stats apps for coaches and players. They r
 | Lacrosse Practice Planner & Playbook | https://centerlinesports.app/lacrosse/ |
 | Volleyball Practice Planner & Playbook | https://centerlinesports.app/volleyball/ |
 | Baseball & Softball Practice Planner and Playbook | https://centerlinesports.app/baseball/ |
-| Golf Stats | https://centerlinesports.app/golf/ |
 | Rink Rally (party game) | https://centerlinesports.app/rink-rally/ |
+
+Golf Stats has moved to https://apexfoundryworks.com/golf/. https://centerlinesports.app/golf/ still helps people save the rounds they kept here.
 
 Each app has a how-to guide inside it (💬 Ask a question, or the ? button), and the site has [Features](https://centerlinesports.app/features/) (with [every feature by category](https://centerlinesports.app/features/all/)), [FAQ](https://centerlinesports.app/faq/), a [blog](https://centerlinesports.app/blog/) and a [contact form](https://centerlinesports.app/contact/).
 

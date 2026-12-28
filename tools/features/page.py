@@ -15,7 +15,7 @@ groups=[
 ('share','📤','Share and save',['Sharing, printing and video','Saving, sync and backup']),
 ('help','💬','Help and settings',['Help and videos','Settings and devices']),
 ('officials','🙋','Officiating',['Hockey Officiating']),
-('more','⛳','Golf and more',['Golf Stats','Rink Rally','The website']),
+('more','🎮','Rink Rally and more',['Rink Rally','The website']),
 ]
 assert sorted(sum((g[3] for g in groups),[]))==sorted(by)
 total=sum(len(c[2]) for c in cats)
@@ -159,7 +159,7 @@ page=f'''<!doctype html>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>All features · Center Line Sports</title>
-  <meta name="description" content="Every feature in the free Center Line Sports apps, by category: AI, drills, 3D, practice plans, playbooks, sharing, help, hockey officiating and golf.">
+  <meta name="description" content="Every feature in the free Center Line Sports apps, by category: AI, drills, 3D, practice plans, playbooks, sharing, help and hockey officiating.">
   <link rel="canonical" href="https://centerlinesports.app/features/all/">
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">

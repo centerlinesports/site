@@ -14,7 +14,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[2]
 APPS = [(n, f"{n.lower()}/apple-touch-icon.png") for n in
-        ("Hockey", "Soccer", "Football", "Basketball", "Lacrosse", "Baseball", "Volleyball", "Golf")]
+        ("Hockey", "Soccer", "Football", "Basketball", "Lacrosse", "Baseball", "Volleyball")]
 APPS.insert(1, ("Officiating", "hockey/officials-180.png"))
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
 
@@ -41,7 +41,7 @@ def text(x, y, size, s, fill="#fff", weight=600, anchor="middle"):
 
 
 def icons(cx, y, size, dx, dy, clip="r", label=0):
-    """The nine apps, three across, centered on cx. label = text size, 0 for no names."""
+    """The eight apps, three across, centered on cx. label = text size, 0 for no names."""
     out = []
     for i, (name, _) in enumerate(APPS):
         x = cx + (i % 3 - 1) * dx - size / 2

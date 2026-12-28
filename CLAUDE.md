@@ -16,12 +16,12 @@ The code is proprietary: see `LICENSE.md`.
 | `shared/planner/` | The practice planner core that all seven sports share |
 | `hockey/` `soccer/` `football/` `basketball/` `lacrosse/` `volleyball/` `baseball/` | One sport pack each: `src/`, `tests/`, `tutorials/`, the guide, and the **built** `<sport>.html` and `how-to.html` |
 | `hockey/src/off*.js`, `officials.js`, `quiz*.js` and neighbors | Hockey Officiating, a separate page at `hockey/hockey.html?officials` |
-| `golf/` | Golf Stats. Plain `index.html` + `golf.js` + `courselist.js`, no app build |
+| `golf/` | Golf Stats moved to apexfoundryworks.com. A page that lets people save their old rounds: keep it, and read its README before touching it |
 | `rink-rally/` | Party game with its own npm project; `app/` is built. `zamboni-race/` only forwards old links: keep it |
 | `shared/*.js` | Sync, help chat, install guide and Apps button, used beyond the planners |
 | `shared/vendor/` | Trimmed three.js and the 3D models, each with a README on rebuilding it |
 | `workers/` | Two Cloudflare Workers, deployed by hand. Merging does **not** deploy them |
-| `exchange/`, `golf/courses.json` | Data written by the apps. Don't edit by hand |
+| `exchange/` | Data written by the apps. Don't edit by hand |
 | `index.html`, `apps/`, `features/`, `blog/`, `faq/`, ... | The website: plain HTML, no build |
 | `tools/` | Launch switch, features list, tutorial recorder, device pictures, Claude skill |
 
@@ -30,11 +30,11 @@ must export. Then read that app's own `README.md`.
 
 ## Build
 
-Node 20 or later (CI uses 22). The planners and Golf need no `npm install` to build.
+Node 20 or later (CI uses 22). The planners need no `npm install` to build.
 
 ```sh
 # After any change in shared/, rebuild all of these and commit the results:
-for s in hockey soccer football basketball lacrosse volleyball baseball golf; do node $s/build.mjs; done
+for s in hockey soccer football basketball lacrosse volleyball baseball; do node $s/build.mjs; done
 
 node hockey/build.mjs            # after a change to one sport only
 node hockey/build.mjs --check    # is the built file up to date? CI fails if not
@@ -45,7 +45,6 @@ Never edit these by hand; the next build overwrites them:
 
 - `<sport>/<sport>.html`: edit `<sport>/src/` or `shared/planner/`.
 - `<app>/how-to.html`: edit `HOW-TO-USE.md`.
-- `golf/gistsync.js`, `helpchat.js`, `installguide.js`, `appshome.js`: edit the originals in `shared/`.
 - `rink-rally/app/`: edit `src/` and `public/`.
 - `features/all/` and its PDF: edit `tools/features/list.py`, then run `tools/features/build.sh`.
 
@@ -122,8 +121,6 @@ ONLY='Playbook' node smoke.mjs   # only the tests whose names match this regex
    - Planner: `APP_VERSION` in `<sport>/src/sport.js` (`year.month.day.n`, for every sport affected),
      plus an entry at the top of `CHANGES` in `shared/planner/menu.js`. For one sport, add
      `only:'<sport>'`; CI then tests just that sport if nothing else shared changed.
-   - Golf: `VERSION` in `golf/golf.js` and the `CACHE` name in `golf/sw.js`. List new app files in
-     `APP_FILES` and `FILES` there.
    - Rink Rally: `src/version.js`, `package.json` and the cache name in `public/sw.js`. Tests check them.
 3. Update `HOW-TO-USE.md` (the in-app help answers from it) and the app's `README.md`. For a new
    feature, also `tools/features/list.py`. Tutorial videos may need recording again.

@@ -192,7 +192,7 @@ rebuild it: `vendor/models/README.md`.
 Keeps an app's records the same on a user's iPhone, iPad and Mac through one
 secret GitHub Gist in their own account, or (planners) through a **sync code**
 and the Center Line sync server (`workers/sync-code`), encrypted on the device
-either way. Used by every planner and Golf (Golf: GitHub only).
+either way. Used by every planner.
 
 **Sync codes:** `sync.setupCode(code, fresh)` starts (`fresh`, with `gsNewCode()`)
 or joins a code; `cfg.codeApi()` gives the server address (`'demo'` keeps boxes in
@@ -201,10 +201,8 @@ box id with PBKDF2; the server only sees the box id and ciphertext. Same merge,
 same sealed file format as the gist. `sync.wipe()` deletes the box.
 
 **Editing:** the planners import this file directly (through
-`planner/sync.js`) and their builds inline it. Golf keeps a byte-for-byte copy,
-`golf/gistsync.js`, which `node golf/build.mjs` writes (its `--check` fails if
-the copy drifts). After a change, run
-`node hockey/build.mjs && node soccer/build.mjs && node football/build.mjs && node basketball/build.mjs && node lacrosse/build.mjs && node volleyball/build.mjs && node baseball/build.mjs && node golf/build.mjs`.
+`planner/sync.js`) and their builds inline it. After a change, run
+`node hockey/build.mjs && node soccer/build.mjs && node football/build.mjs && node basketball/build.mjs && node lacrosse/build.mjs && node volleyball/build.mjs && node baseball/build.mjs`.
 Every top-level name starts with `gs`/`GS` so it can't clash with app code in one script.
 
 **Using it in an app:** describe the collections and how to apply a merge;
@@ -228,7 +226,7 @@ How it works is described under "Sync" in `hockey/README.md`.
 
 ## help-chat.js: 💬 Ask a question
 
-The help chat every app uses (Hockey, Soccer, Golf). It answers questions from the
+The help chat every planner uses. It answers questions from the
 app's own guide, `how-to.html`, on the device: no server, no AI service, no key, and
 nothing leaves the device. It works offline because each app's service worker keeps
 `how-to.html`, and since it reads the guide at runtime a guide-only change never
@@ -252,16 +250,14 @@ The user text is `cfg.ai.context()`, the last 3 questions and answers, and the q
 The model replies `{"answer","see":[ids]}`; `hcMd` renders a safe Markdown subset (escape
 first, then bold, italic, code, lists), and the "In the guide" links are the `see` ids plus
 the BM25 hits for the same question. A failed or stopped call shows the BM25 answer.
-Without `cfg.ai` (Golf today) nothing changes and no network call is ever made.
+Without `cfg.ai` nothing changes and no network call is ever made.
 
 **Using it in an app:** `const chat = createHelpChat({ guide, app, starters, synonyms })`,
 then `chat.mount(el)` inside a flex-column element, and `chat.top(q)` for tests or the
-console (`askTop('…')` in the built planners, `golf.askTop('…')` in Golf).
+console (`askTop('…')` in the built planners).
 
 **Editing:** the planners import it through `planner/ask.js` and their builds inline
-it. Golf keeps a byte-for-byte copy, `golf/helpchat.js`, which `node golf/build.mjs`
-writes and loads with a dynamic `import()` the first time the chat opens. After a
-change, run `node hockey/build.mjs && node soccer/build.mjs && node football/build.mjs && node basketball/build.mjs && node lacrosse/build.mjs && node volleyball/build.mjs && node baseball/build.mjs && node golf/build.mjs`.
+it. After a change, run `node hockey/build.mjs && node soccer/build.mjs && node football/build.mjs && node basketball/build.mjs && node lacrosse/build.mjs && node volleyball/build.mjs && node baseball/build.mjs`.
 Every top-level name starts with `hc`/`HC`.
 
 ## install-guide.js: 📲 Add to Home Screen
@@ -288,7 +284,7 @@ agent freezes the OS number at `18_6`, but its `Version/26.0` token is real, so 
 says "Macintosh", so a Mac user agent with `maxTouchPoints > 1` counts as an iPad.
 
 **Another device's steps, and ▶ Watch how:** when the caller passes `videos: {iphone, android, mac}`
-(the planners do; golf and the homepage don't), the card gets iPhone / Android / Mac buttons and a
+(the planners do; the homepage doesn't), the card gets iPhone / Android / Mac buttons and a
 **▶ Watch how** button that plays that device's video in the same card. This device's own button keeps
 its real browser and version, says iPad on an iPad and Computer on a PC, and only it has the arrow. The
 video button shows only for the browser filmed: Safari, or Chrome on Android. On a computer where the
@@ -317,6 +313,5 @@ A way back to the Center Line app folder (`/apps/`, see the main README section 
 - `appsHomeView()`: in Home Screen mode (`navigator.standalone`, or `display-mode: standalone` / `fullscreen`), the `localStorage` `cls.view` value, `"apps"` (set by every visit to `/apps/`) or `"site"` (set by **Full website** and by the homepage whenever it shows in Home Screen mode); otherwise `''`. `appsHomeOn()` is `!!appsHomeView()`. `window.__appsHome = true` (folder) or `'site'` forces it in tests.
 - `appsHomeButton(cls)`: an `<a class="apps-home …">` to `/apps/` (four squares, Apps) or `/?site` (house, Home), or `null`.
 - **Planners:** `planner/appshome.js` puts it first in the top bar as an `.hb` button, icon only under 600px wide. Each sport's `main.js` imports `../../shared/apps-home.js` then `planner/appshome.js`.
-- **Golf:** `golf/appshome.js` (copy made by `golf/build.mjs`, in `APP_FILES`), a round `.iconbtn` before the brand.
 - **Rink Rally:** `rink-rally/public/appshome.js` (copy; `test/appshome.test.js` checks it), a pill at the top left of the start screen.
 - A planner added to the Home Screen on its own keeps its own storage on iOS, never sees `cls.view`, and shows no button.

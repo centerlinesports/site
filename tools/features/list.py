@@ -169,16 +169,6 @@ cats=[
 ('Checklists for before and after the game','Your bag, partners, ice, nets and equipment, then the handshake line, scoresheet and game report.',''),
 ('Referee and linesman icons','Drawn officials on the flat rink, with orange armbands on the referee. In the hockey planner too.',''),
 ]),
-('Golf Stats','A score and stats tracker for iPhone, iPad, Android and Mac.',[
-('Score a round','Score, fairway, putts, penalties and bunkers. Greens in regulation are worked out for you.',''),
-('Clubs and GPS','Choose your bag, pick the club, and measure how far you hit it.',''),
-('Playing partners','Up to four players, with skins, Nassau, handicap strokes and who owes what.',''),
-('Stats','Trends, scoring average, handicap estimate, strokes gained, scrambling, sand saves, and hole by hole.',''),
-('Goals','Set targets and see which rounds met them.',''),
-('Courses','Shared course list with Near me, an online search, or add your own by pasting the scorecard.',''),
-('Scorecards','Three styles, a picture to share, and print or PDF.',''),
-('Sync, backup and help','GitHub sync, export and import, and Ask a question.',''),
-]),
 ('Rink Rally','A party game. The iPad, Mac or TV is the rink, and each phone steers.',[
 ('Join','Scan a code or type four letters. Up to 8 drivers and 12 watchers.',''),
 ('Ways to play','Lap races or Clean the ice, on four tracks, with teams, power-ups and computer drivers. You can also play solo.',''),
@@ -285,7 +275,7 @@ i{font-style:normal;color:#b91c1c;font-weight:700;display:inline-block;min-width
 tot=f'<div class="total">Total number of features = {total}'+('' if PUB or not coming else f'<small>{total-coming} live now and {coming} coming</small>')+'</div>'
 doc=f'''<!doctype html><html lang="en"><meta charset="utf-8"><title>Center Line Sports: all features by category</title><style>{css}</style>
 <div class="first"><div class="top"><img src="data:image/png;base64,{logo}" alt="Center Line Sports"></div><h1>All features, by category</h1>
-<p class="lead">Everything in the seven practice planners, Hockey Officiating, Golf Stats, Rink Rally and the website, as of {datetime.date.today():%B} {datetime.date.today().day}, {datetime.date.today().year}. Every app is free, with no ads and no account.</p>
+<p class="lead">Everything in the seven practice planners, Hockey Officiating, Rink Rally and the website, as of {datetime.date.today():%B} {datetime.date.today().day}, {datetime.date.today().year}. Every app is free, with no ads and no account.</p>
 <div class="key"><div>No tag: shows at every level, in all seven sports for a planner feature.</div><div>{C} shows at the Coach level and up. &nbsp; {P} shows at the Pro level.</div><div>{H} only in the sport or sports named.</div><div><b class="w">▶ Watch</b> opens a short video. {len(WATCH)} features have one.</div>{'' if PUB else f'<div>{N} built but not live yet. There are {coming} of these.</div>'}</div>
 <nav class="toc">{toc}</nav>{tot}</div>{sec}</html>'''
 open(OUT+'/list.html','w').write(doc);print(total,coming,len(WATCH),'with a video,',len(set(WATCH.values())),'videos')
