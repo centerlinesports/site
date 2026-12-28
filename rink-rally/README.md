@@ -54,7 +54,7 @@ You need Node 20 or later. Check it with `node -v`. If it isn't installed, get i
 
 npm only finds the game from inside its folder. If you run `npm start` from your home folder you get an `ENOENT ... package.json` error.
 
-    cd ~/Developer/centerlinesports/platform/rink-rally
+    cd ~/Developer/centerlinesports/site/rink-rally
 
 ### 3. Start the game
 
@@ -90,7 +90,7 @@ Click into the Terminal window where the game is running and press **Control+C**
 
 ### Get updates
 
-    cd ~/Developer/centerlinesports/platform
+    cd ~/Developer/centerlinesports/site
     git pull
     cd rink-rally
     npm install
@@ -232,7 +232,7 @@ How it works: `public/tilt.js` turns Safari's `deviceorientation` angles (beta, 
 **I ran `npm start` and got an `ENOENT ... package.json` error.**
 You ran it from your home folder. Move into the game folder first, then start it:
 
-    cd ~/Developer/centerlinesports/platform/rink-rally
+    cd ~/Developer/centerlinesports/site/rink-rally
     npm start
 
 **How do I stop the game? `npm stop` doesn't work.**
