@@ -26,7 +26,7 @@ import { $, clone, esc, fmtDate, toast, uid } from './util.js';
 
 /* ================= drill exchange ================= */
 const EX_LIVE='https://centerlinesports.app';
-const EX_REPO={owner:'centerlinesports',repo:'platform',branch:'main'};
+const EX_REPO={owner:'centerlinesports',repo:'site',branch:'main'};
 const EX_PATH=`exchange/${SPORT.id}.json`, EX_BACKUPS='exchange/backups', EX_KEEP=20;
 const EX_KEY='cls.exchange.'+SPORT.id;         // cached list, my shares, my reports (this sport)
 const EX_ME='cls.exchange.me';                  // the name and team a coach shares under
@@ -182,9 +182,9 @@ function exGh(token){ const base=`https://api.github.com/repos/${EX_REPO.owner}/
     write:(path,text,sha,message)=>call(`/contents/${path}`,'PUT',{message,branch:EX_REPO.branch,content:enc(text),...(sha?{sha}:{})}),
     list:path=>call(`/contents/${path}?ref=${EX_REPO.branch}`).catch(e=>{ if(e.status===404) return []; throw e; }),
     del:(path,sha,message)=>call(`/contents/${path}`,'DELETE',{message,sha,branch:EX_REPO.branch}) }; }
-const exTokMsg=e=>e.status===401?'GitHub turned down the token. It may have expired: make a new one.':e.status===403?'The token can\'t write to centerlinesports/platform. It needs Contents: Read and write on that repository.':e.status===404?'GitHub can\'t see centerlinesports/platform with this token.':'Could not reach GitHub. Check the internet connection.';
+const exTokMsg=e=>e.status===401?'GitHub turned down the token. It may have expired: make a new one.':e.status===403?'The token can\'t write to centerlinesports/site. It needs Contents: Read and write on that repository.':e.status===404?'GitHub can\'t see centerlinesports/site with this token.':'Could not reach GitHub. Check the internet connection.';
 function exAdmin(){ const tok=exGet(EX_ADMIN,'');
-  if(!tok){ openModal(`<h3>🔑 Exchange admin</h3><p class="note" style="margin-top:0">Only for whoever looks after the drill exchange. On GitHub, make a fine-grained token with access to <b>centerlinesports/platform</b> and <b>Contents: Read and write</b>, then paste it here. It stays on this device only.</p>
+  if(!tok){ openModal(`<h3>🔑 Exchange admin</h3><p class="note" style="margin-top:0">Only for whoever looks after the drill exchange. On GitHub, make a fine-grained token with access to <b>centerlinesports/site</b> and <b>Contents: Read and write</b>, then paste it here. It stays on this device only.</p>
     <label class="fld">GitHub token<input id="exTok" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…"></label><p class="note" id="exTokMsg" role="status"></p>
     <div class="row"><button class="btn" data-act="exTab" data-v="ex">Back</button><button class="btn pri" data-act="exAdmTok">Check and save</button></div>`); return; }
   if(!EXS.adm) EXS.adm={unlist:[],keep:[],pick:{},api:null};

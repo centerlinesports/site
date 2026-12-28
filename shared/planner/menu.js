@@ -400,6 +400,8 @@ export function openHelp(){
 // Newest first. Shared by every sport, so the wording uses TERM (rink/field, puck/ball).
 // only:'<sport id>' limits an entry to one sport's What's new.
 export const CHANGES=[
+  {v:'2026.12.28.1',items:()=>[
+    '🔧 Behind the scenes: our files moved to a new home. Your plans and everything you use stay the same.']},
   {v:'2026.12.23.10',only:'hockey',items:()=>[
     '🙋 Hockey Officiating, Make the call: the choices now have a colored letter, A to D, right under the question. The empty gap is gone and the rink is larger. Official’s eyes has the same buttons and its own icon.',
     '👁 Show me the call stays in 3D at every level. Use the view buttons at the bottom for 3D or Flat.']},
