@@ -2,6 +2,176 @@
  "v": 1,
  "sport": "hockey",
  "api": "https://drill-exchange.centerlinesportsapp.workers.dev",
- "updated": "2026-12-19T00:00:00.000Z",
- "drills": []
+ "updated": "2026-12-28T18:04:50.405Z",
+ "drills": [
+  {
+   "id": "6n02334w2q",
+   "added": "2026-12-28",
+   "ages": [
+    "U12"
+   ],
+   "tags": [],
+   "by": "",
+   "team": "",
+   "sig": "1xnlkco",
+   "d": {
+    "n": "Breakout Passing Warm-Up",
+    "m": 8,
+    "t": "Stick on the ice, show a target\nSoft hands to receive on forehand and backhand\nHead up before every pass\nKeep feet moving",
+    "v": "full",
+    "k": 1,
+    "cp": {
+     "1": "D1 carries behind the net as W1 drops to the hash marks",
+     "2": "D1 passes up the boards to W1",
+     "3": "W1 carries up the boards past the blue line to center"
+    },
+    "o": [
+     {
+      "type": "player",
+      "x": 188,
+      "y": 12,
+      "role": "D",
+      "team": "A",
+      "num": 1
+     },
+     {
+      "type": "player",
+      "x": 188,
+      "y": 15,
+      "role": "D",
+      "team": "A",
+      "num": 2
+     },
+     {
+      "type": "player",
+      "x": 188,
+      "y": 18,
+      "role": "D",
+      "team": "A",
+      "num": 3
+     },
+     {
+      "type": "puck",
+      "x": 185.5,
+      "y": 13
+     },
+     {
+      "type": "pucks",
+      "x": 182,
+      "y": 12
+     },
+     {
+      "type": "player",
+      "x": 130,
+      "y": 4,
+      "role": "W",
+      "team": "A",
+      "num": 1
+     },
+     {
+      "type": "player",
+      "x": 133,
+      "y": 4,
+      "role": "W",
+      "team": "A",
+      "num": 2
+     },
+     {
+      "type": "player",
+      "x": 136,
+      "y": 4,
+      "role": "W",
+      "team": "A",
+      "num": 3
+     },
+     {
+      "type": "player",
+      "x": 185.5,
+      "y": 42.5,
+      "role": "G",
+      "team": "B",
+      "num": 1
+     }
+    ],
+    "l": [
+     {
+      "k": "carry",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        188,
+        12
+       ],
+       [
+        192,
+        20
+       ],
+       [
+        190,
+        30
+       ]
+      ],
+      "a": 0
+     },
+     {
+      "k": "skate",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        130,
+        4
+       ],
+       [
+        150,
+        6
+       ],
+       [
+        165,
+        8
+       ]
+      ],
+      "x": 1,
+      "a": 5
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        190,
+        30
+       ],
+       [
+        165,
+        8
+       ]
+      ]
+     },
+     {
+      "k": "carry",
+      "c": "#111827",
+      "s": 3,
+      "p": [
+       [
+        165,
+        8
+       ],
+       [
+        130,
+        9
+       ],
+       [
+        100,
+        10
+       ]
+      ],
+      "a": 5
+     }
+    ]
+   }
+  }
+ ]
 }
