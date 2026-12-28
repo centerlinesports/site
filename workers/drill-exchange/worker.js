@@ -3,7 +3,7 @@
    The practice planners are a static site, so a coach's phone can't write to the shared drill
    list by itself. This small Worker can: it holds a GitHub token (the Worker secret GITHUB_TOKEN,
    never in this file) and adds each shared drill to exchange/<sport>.json in
-   centerlinesports/platform. GitHub Pages then serves the new list to every coach.
+   centerlinesports/site. GitHub Pages then serves the new list to every coach.
 
    POST /submit  {sport, d, ages, tags, by, team, own, hp}  → adds a drill, answers {ok, id}
    POST /report  {sport, id, why}                         → counts a report; 3 reports hide a drill
@@ -14,7 +14,7 @@
    and each address can share a few drills an hour. Nothing else in the repo can be changed.
    Setup: workers/drill-exchange/README.md. */
 
-const REPO = 'centerlinesports/platform', BRANCH = 'main';
+const REPO = 'centerlinesports/site', BRANCH = 'main';
 const SPORTS = ['hockey', 'soccer', 'football', 'basketball', 'lacrosse', 'volleyball', 'baseball'];
 const AGES = ['U8', 'U10', 'U12', 'U14', 'U16+', 'Adult'];
 const HIDE_AT = 3;            // reports that hide a drill until Kurt looks at it

@@ -22,7 +22,7 @@ Free: Cloudflare's free Workers plan allows 100,000 requests a day.
 1. **GitHub token.** github.com → your picture → Settings → Developer settings → Personal access
    tokens → **Fine-grained tokens** → Generate new token.
    - Name: `drill-exchange`. Expiration: 1 year (set a reminder to renew it).
-   - Resource owner: **centerlinesports**. Repository access: **Only select repositories** → `platform`.
+   - Resource owner: **centerlinesports**. Repository access: **Only select repositories** → `site`.
    - Permissions → Repository permissions → **Contents: Read and write**. Nothing else.
    - Generate, and copy the token (it starts `github_pat_`). Don't paste it anywhere but step 3.
 2. **Worker.** dash.cloudflare.com → **Workers & Pages** → Create → **Create Worker** (Hello World)
