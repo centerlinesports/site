@@ -1,7 +1,1008 @@
 {
  "v": 1,
  "sport": "baseball",
- "api": "https://drill-exchange.centerlinesportsapp.workers.dev",
- "updated": "2026-12-19T00:00:00.000Z",
- "drills": []
+ "api": "",
+ "updated": "2026-12-28T18:00:00.000Z",
+ "drills": [
+  {
+   "id": "sample0",
+   "added": "2026-12-28",
+   "ages": [
+    "U8",
+    "U10",
+    "U12",
+    "U14"
+   ],
+   "tags": [
+    "Warm-up",
+    "Throwing",
+    "Catching"
+   ],
+   "by": "Coach Kim S.",
+   "team": "Sample team",
+   "sig": "s0",
+   "d": {
+    "n": "Partner throwing (play catch)",
+    "m": 10,
+    "t": "Partners 45 to 60 feet apart (closer for the little ones), one ball per pair.\nStep to your target, glove side points, throw through your partner's chest. Catch with two hands.\nBack up a few steps every ten throws: finish with long toss for the older players.",
+    "v": "full",
+    "k": 1,
+    "o": [
+     {
+      "type": "player",
+      "role": "IF",
+      "num": 1,
+      "team": "A",
+      "x": 68.33,
+      "y": 108.22
+     },
+     {
+      "type": "player",
+      "role": "IF",
+      "num": 2,
+      "team": "A",
+      "x": 89.44,
+      "y": 104
+     },
+     {
+      "type": "player",
+      "role": "IF",
+      "num": 3,
+      "team": "A",
+      "x": 110.56,
+      "y": 104
+     },
+     {
+      "type": "player",
+      "role": "IF",
+      "num": 4,
+      "team": "A",
+      "x": 131.67,
+      "y": 108.22
+     },
+     {
+      "type": "player",
+      "role": "OF",
+      "num": 1,
+      "team": "A",
+      "x": 62,
+      "y": 85
+     },
+     {
+      "type": "player",
+      "role": "OF",
+      "num": 2,
+      "team": "A",
+      "x": 87.33,
+      "y": 79.51
+     },
+     {
+      "type": "player",
+      "role": "OF",
+      "num": 3,
+      "team": "A",
+      "x": 112.67,
+      "y": 79.51
+     },
+     {
+      "type": "player",
+      "role": "OF",
+      "num": 4,
+      "team": "A",
+      "x": 138,
+      "y": 85
+     },
+     {
+      "type": "puck",
+      "x": 69.95,
+      "y": 105
+     },
+     {
+      "type": "puck",
+      "x": 91.06,
+      "y": 100.78
+     },
+     {
+      "type": "puck",
+      "x": 112.16,
+      "y": 100.78
+     },
+     {
+      "type": "puck",
+      "x": 133.27,
+      "y": 105
+     }
+    ],
+    "l": [
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        68.33,
+        108.22
+       ],
+       [
+        62,
+        85
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        89.44,
+        104
+       ],
+       [
+        87.33,
+        79.51
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        110.56,
+        104
+       ],
+       [
+        112.67,
+        79.51
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        131.67,
+        108.22
+       ],
+       [
+        138,
+        85
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        62,
+        85
+       ],
+       [
+        68.33,
+        108.22
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        87.33,
+        79.51
+       ],
+       [
+        89.44,
+        104
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        112.67,
+        79.51
+       ],
+       [
+        110.56,
+        104
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        138,
+        85
+       ],
+       [
+        131.67,
+        108.22
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample1",
+   "added": "2026-12-27",
+   "ages": [
+    "U12",
+    "U14"
+   ],
+   "tags": [
+    "Infield",
+    "Double play"
+   ],
+   "by": "Coach Ray M.",
+   "team": "Sample team",
+   "sig": "s1",
+   "pick": true,
+   "d": {
+    "n": "Double play feeds at second",
+    "m": 10,
+    "t": "Shortstops and second basemen in two lines. The coach rolls or hits the ball to the shortstop, who feeds the second baseman at the bag.\nSecond baseman: get to the bag early, catch the ball over the bag, step off away from the runner and throw to first.\nSwitch sides: second baseman feeds, shortstop turns it.",
+    "v": "half",
+    "k": 1,
+    "o": [
+     {
+      "type": "coach",
+      "num": 1,
+      "x": 104.22,
+      "y": 141.16
+     },
+     {
+      "type": "puck",
+      "x": 106.23,
+      "y": 144.14
+     },
+     {
+      "type": "pucks",
+      "x": 105.91,
+      "y": 140.31
+     },
+     {
+      "type": "player",
+      "role": "SS",
+      "num": 0,
+      "team": "A",
+      "x": 89.02,
+      "y": 127.64
+     },
+     {
+      "type": "player",
+      "role": "2B",
+      "num": 0,
+      "team": "A",
+      "x": 110.98,
+      "y": 127.64
+     },
+     {
+      "type": "player",
+      "role": "1B",
+      "num": 0,
+      "team": "A",
+      "x": 125.76,
+      "y": 152.13
+     },
+     {
+      "type": "player",
+      "role": "IF",
+      "num": 1,
+      "team": "A",
+      "x": 87.33,
+      "y": 124.69
+     },
+     {
+      "type": "player",
+      "role": "IF",
+      "num": 2,
+      "team": "A",
+      "x": 112.67,
+      "y": 124.69
+     },
+     {
+      "type": "player",
+      "role": "R",
+      "num": 1,
+      "team": "B",
+      "x": 124.49,
+      "y": 150.44
+     }
+    ],
+    "l": [
+     {
+      "k": "skate",
+      "c": "#2563eb",
+      "s": 1,
+      "p": [
+       [
+        89.02,
+        127.64
+       ],
+       [
+        90.5,
+        131.66
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#2563eb",
+      "s": 1,
+      "p": [
+       [
+        110.98,
+        127.64
+       ],
+       [
+        100.63,
+        127.43
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 1,
+      "p": [
+       [
+        124.49,
+        150.44
+       ],
+       [
+        108.44,
+        134.4
+       ]
+      ]
+     },
+     {
+      "k": "grounder",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        104.22,
+        141.16
+       ],
+       [
+        90.29,
+        131.02
+       ]
+      ]
+     },
+     {
+      "k": "slide",
+      "c": "#dc2626",
+      "s": 2,
+      "p": [
+       [
+        108.44,
+        134.4
+       ],
+       [
+        101.69,
+        128.49
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        90.5,
+        131.66
+       ],
+       [
+        100.63,
+        127.43
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 3,
+      "p": [
+       [
+        100.63,
+        127.43
+       ],
+       [
+        125.76,
+        152.13
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample2",
+   "added": "2026-12-26",
+   "ages": [
+    "U12",
+    "U14"
+   ],
+   "tags": [
+    "Catchers",
+    "Throwing",
+    "Steal"
+   ],
+   "by": "",
+   "team": "",
+   "sig": "s2",
+   "d": {
+    "n": "Catchers: throw down to second",
+    "m": 10,
+    "t": "The pitcher throws, the runner steals, the catcher catches, comes up throwing and the shortstop takes the throw at the bag.\nQuick feet and a quick exchange beat a big arm. Aim at the bag, knee high, on the first-base side.\nTime it: under 2.2 seconds is good for high school.",
+    "v": "half",
+    "k": 1,
+    "o": [
+     {
+      "type": "player",
+      "role": "P",
+      "num": 0,
+      "team": "A",
+      "x": 100,
+      "y": 155.51
+     },
+     {
+      "type": "puck",
+      "x": 100,
+      "y": 159.11
+     },
+     {
+      "type": "player",
+      "role": "C",
+      "num": 0,
+      "team": "A",
+      "x": 100,
+      "y": 181.27
+     },
+     {
+      "type": "player",
+      "role": "SS",
+      "num": 0,
+      "team": "A",
+      "x": 89.02,
+      "y": 127.64
+     },
+     {
+      "type": "player",
+      "role": "2B",
+      "num": 0,
+      "team": "A",
+      "x": 110.98,
+      "y": 127.64
+     },
+     {
+      "type": "player",
+      "role": "R",
+      "num": 1,
+      "team": "B",
+      "x": 121.96,
+      "y": 147.91
+     },
+     {
+      "type": "player",
+      "role": "B",
+      "num": 0,
+      "team": "B",
+      "x": 97.68,
+      "y": 180
+     }
+    ],
+    "l": [
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 1,
+      "p": [
+       [
+        121.96,
+        147.91
+       ],
+       [
+        105.91,
+        131.87
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#2563eb",
+      "s": 1,
+      "p": [
+       [
+        89.02,
+        127.64
+       ],
+       [
+        100.63,
+        127.43
+       ]
+      ]
+     },
+     {
+      "k": "pitch",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        100,
+        155.51
+       ],
+       [
+        100,
+        181.27
+       ]
+      ]
+     },
+     {
+      "k": "slide",
+      "c": "#dc2626",
+      "s": 2,
+      "p": [
+       [
+        105.91,
+        131.87
+       ],
+       [
+        100.84,
+        126.8
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        100,
+        181.27
+       ],
+       [
+        100.63,
+        127.43
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample3",
+   "added": "2026-12-25",
+   "ages": [
+    "U12",
+    "U14"
+   ],
+   "tags": [
+    "Outfield",
+    "Fly balls",
+    "Communication"
+   ],
+   "by": "Coach Pat O.",
+   "team": "Sample team",
+   "sig": "s3",
+   "d": {
+    "n": "Gap balls: the center fielder has priority",
+    "m": 10,
+    "t": "The coach hits a fly ball into the gap. Both outfielders go hard. The center fielder calls it (\"Ball! Ball!\") and the left fielder peels off behind him.\nThe outfielder who catches it throws to the shortstop at the cutoff.",
+    "v": "full",
+    "k": 1,
+    "o": [
+     {
+      "type": "coach",
+      "num": 1,
+      "x": 100.84,
+      "y": 177.47
+     },
+     {
+      "type": "pucks",
+      "x": 103.38,
+      "y": 179.16
+     },
+     {
+      "type": "puck",
+      "x": 103.65,
+      "y": 175.22
+     },
+     {
+      "type": "puck",
+      "x": 103.63,
+      "y": 179.75
+     },
+     {
+      "type": "puck",
+      "x": 99.06,
+      "y": 174.34
+     },
+     {
+      "type": "player",
+      "role": "LF",
+      "num": 0,
+      "team": "A",
+      "x": 36.67,
+      "y": 78.67
+     },
+     {
+      "type": "player",
+      "role": "CF",
+      "num": 0,
+      "team": "A",
+      "x": 100,
+      "y": 53.33
+     },
+     {
+      "type": "player",
+      "role": "SS",
+      "num": 0,
+      "team": "A",
+      "x": 86.49,
+      "y": 123
+     }
+    ],
+    "l": [
+     {
+      "k": "skate",
+      "c": "#2563eb",
+      "s": 1,
+      "p": [
+       [
+        100,
+        53.33
+       ],
+       [
+        68.76,
+        59.24
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#2563eb",
+      "s": 1,
+      "p": [
+       [
+        36.67,
+        78.67
+       ],
+       [
+        62.84,
+        65.16
+       ],
+       [
+        66.22,
+        55.87
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#2563eb",
+      "s": 1,
+      "p": [
+       [
+        86.49,
+        123
+       ],
+       [
+        83.11,
+        95.56
+       ]
+      ]
+     },
+     {
+      "k": "fly",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        100.84,
+        177.47
+       ],
+       [
+        67.07,
+        60.93
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        68.76,
+        59.24
+       ],
+       [
+        83.11,
+        95.56
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample4",
+   "added": "2026-12-24",
+   "ages": [
+    "U8",
+    "U10",
+    "U12",
+    "U14"
+   ],
+   "tags": [
+    "Base running",
+    "Conditioning"
+   ],
+   "by": "Coach Jen K.",
+   "team": "Sample team",
+   "sig": "s4",
+   "pick": true,
+   "d": {
+    "n": "Home to first: run through the bag",
+    "m": 8,
+    "t": "Swing, drop the bat (don't throw it) and run hard through the bag, touching the front of it.\nRun in the running lane, chin up, and don't slow down or leap at the bag.\nAfter the bag, look right for an overthrow.",
+    "v": "half",
+    "k": 1,
+    "o": [
+     {
+      "type": "player",
+      "role": "B",
+      "num": 1,
+      "team": "B",
+      "x": 97.68,
+      "y": 180
+     },
+     {
+      "type": "player",
+      "role": "B",
+      "num": 2,
+      "team": "B",
+      "x": 95.78,
+      "y": 184.22
+     },
+     {
+      "type": "player",
+      "role": "B",
+      "num": 3,
+      "team": "B",
+      "x": 94.09,
+      "y": 185.91
+     },
+     {
+      "type": "coach",
+      "num": 1,
+      "x": 135.47,
+      "y": 158.04
+     },
+     {
+      "type": "cone",
+      "x": 133.78,
+      "y": 146.22
+     }
+    ],
+    "l": [
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 1,
+      "p": [
+       [
+        97.68,
+        180
+       ],
+       [
+        112.67,
+        168.18
+       ],
+       [
+        126.87,
+        153.13
+       ],
+       [
+        132.93,
+        147.07
+       ]
+      ],
+      "x": 1
+     },
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 1,
+      "p": [
+       [
+        95.78,
+        184.22
+       ],
+       [
+        97.47,
+        179.58
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample5",
+   "added": "2026-12-23",
+   "ages": [
+    "U12",
+    "U14"
+   ],
+   "tags": [
+    "Pitchers",
+    "Catchers"
+   ],
+   "by": "Coach Lee W.",
+   "team": "Sample team",
+   "sig": "s5",
+   "d": {
+    "n": "Bullpen: pitch to spots",
+    "m": 12,
+    "t": "The catcher sets up on a spot (down and away, down and in, up) and the pitcher throws to the glove.\nCount strikes to each spot. Fastballs first, then off-speed, then from the stretch.\nFollow your league's pitch count and rest rules: track pitches in the notes.",
+    "v": "zone",
+    "k": 1,
+    "o": [
+     {
+      "type": "player",
+      "role": "P",
+      "num": 0,
+      "team": "A",
+      "x": 100,
+      "y": 155.51
+     },
+     {
+      "type": "puck",
+      "x": 100,
+      "y": 159.11
+     },
+     {
+      "type": "puck",
+      "x": 96.58,
+      "y": 156.64
+     },
+     {
+      "type": "puck",
+      "x": 103.42,
+      "y": 156.64
+     },
+     {
+      "type": "player",
+      "role": "C",
+      "num": 0,
+      "team": "A",
+      "x": 100,
+      "y": 181.27
+     },
+     {
+      "type": "cone",
+      "x": 96.62,
+      "y": 181.69
+     },
+     {
+      "type": "cone",
+      "x": 103.38,
+      "y": 181.69
+     }
+    ],
+    "l": [
+     {
+      "k": "back",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        100,
+        181.27
+       ],
+       [
+        100.84,
+        181.27
+       ]
+      ]
+     },
+     {
+      "k": "pitch",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        100,
+        155.51
+       ],
+       [
+        100.84,
+        181.27
+       ]
+      ]
+     },
+     {
+      "k": "back",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        100.84,
+        181.27
+       ],
+       [
+        99.16,
+        181.27
+       ]
+      ]
+     },
+     {
+      "k": "pitch",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        98.73,
+        155.93
+       ],
+       [
+        99.16,
+        181.27
+       ]
+      ]
+     },
+     {
+      "k": "back",
+      "c": "#111827",
+      "s": 3,
+      "p": [
+       [
+        99.16,
+        181.27
+       ],
+       [
+        100,
+        181.27
+       ]
+      ]
+     },
+     {
+      "k": "pitch",
+      "c": "#111827",
+      "s": 3,
+      "p": [
+       [
+        101.27,
+        155.93
+       ],
+       [
+        100,
+        181.27
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ ]
 }

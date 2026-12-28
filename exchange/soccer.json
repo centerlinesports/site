@@ -1,7 +1,1011 @@
 {
  "v": 1,
  "sport": "soccer",
- "api": "https://drill-exchange.centerlinesportsapp.workers.dev",
- "updated": "2026-12-28T00:00:00.000Z",
- "drills": []
+ "api": "",
+ "updated": "2026-12-28T18:00:00.000Z",
+ "drills": [
+  {
+   "id": "sample0",
+   "added": "2026-12-28",
+   "ages": [
+    "U8",
+    "U10"
+   ],
+   "tags": [
+    "Warm-up",
+    "Dribbling",
+    "Fun"
+   ],
+   "by": "Coach Kim S.",
+   "team": "Sample team",
+   "sig": "s0",
+   "d": {
+    "n": "Dribble through the gates",
+    "m": 8,
+    "t": "Pairs of cones make gates all over the area; every player has a ball.\nDribble through as many gates as you can in a minute. Count them!\nSmall touches with both feet, head up to find the next open gate.",
+    "v": "half",
+    "k": 1,
+    "o": [
+     {
+      "type": "player",
+      "role": "M",
+      "num": 1,
+      "team": "A",
+      "x": 123.81,
+      "y": 38.09
+     },
+     {
+      "type": "puck",
+      "x": 125.78,
+      "y": 40.08
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 2,
+      "team": "A",
+      "x": 123.81,
+      "y": 83.81
+     },
+     {
+      "type": "puck",
+      "x": 125.79,
+      "y": 85.79
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 3,
+      "team": "A",
+      "x": 158.1,
+      "y": 64.76
+     },
+     {
+      "type": "puck",
+      "x": 160.08,
+      "y": 66.74
+     },
+     {
+      "type": "cone",
+      "x": 139.05,
+      "y": 26.66
+     },
+     {
+      "type": "cone",
+      "x": 139.05,
+      "y": 34.28
+     },
+     {
+      "type": "cone",
+      "x": 146.67,
+      "y": 72.38
+     },
+     {
+      "type": "cone",
+      "x": 146.67,
+      "y": 80
+     },
+     {
+      "type": "cone",
+      "x": 169.52,
+      "y": 45.71
+     },
+     {
+      "type": "cone",
+      "x": 169.52,
+      "y": 53.33
+     },
+     {
+      "type": "cone",
+      "x": 173.33,
+      "y": 95.24
+     },
+     {
+      "type": "cone",
+      "x": 173.33,
+      "y": 102.86
+     },
+     {
+      "type": "cone",
+      "x": 116.19,
+      "y": 60.95
+     },
+     {
+      "type": "cone",
+      "x": 116.19,
+      "y": 68.57
+     }
+    ],
+    "l": [
+     {
+      "k": "carry",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        123.81,
+        38.09
+       ],
+       [
+        135.24,
+        36.19
+       ],
+       [
+        142.86,
+        30.47
+       ],
+       [
+        150.48,
+        38.09
+       ]
+      ]
+     },
+     {
+      "k": "carry",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        123.81,
+        83.81
+       ],
+       [
+        137.14,
+        80
+       ],
+       [
+        146.67,
+        76.19
+       ],
+       [
+        158.1,
+        80
+       ]
+      ]
+     },
+     {
+      "k": "carry",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        158.1,
+        64.76
+       ],
+       [
+        165.71,
+        57.14
+       ],
+       [
+        169.52,
+        49.52
+       ],
+       [
+        177.14,
+        45.71
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample1",
+   "added": "2026-12-27",
+   "ages": [
+    "U10",
+    "U12",
+    "U14"
+   ],
+   "tags": [
+    "Dribbling",
+    "Defending",
+    "1v1"
+   ],
+   "by": "Coach Ray M.",
+   "team": "Sample team",
+   "sig": "s1",
+   "pick": true,
+   "d": {
+    "n": "1 v 1 to the end line",
+    "m": 10,
+    "t": "The coach passes to the attacker, the defender closes him down. Score by dribbling across the end line between the cones.\nAttacker: attack at speed, use a move, then accelerate. Defender: get there fast, then slow down and stay side-on.\nSwitch roles every turn.",
+    "v": "half",
+    "k": 1,
+    "o": [
+     {
+      "type": "player",
+      "role": "M",
+      "num": 1,
+      "team": "A",
+      "x": 116.19,
+      "y": 53.33
+     },
+     {
+      "type": "player",
+      "role": "D",
+      "num": 1,
+      "team": "B",
+      "x": 158.1,
+      "y": 76.19
+     },
+     {
+      "type": "coach",
+      "num": 1,
+      "x": 116.19,
+      "y": 72.38
+     },
+     {
+      "type": "puck",
+      "x": 117.33,
+      "y": 71.24
+     },
+     {
+      "type": "cone",
+      "x": 165.71,
+      "y": 41.9
+     },
+     {
+      "type": "cone",
+      "x": 165.71,
+      "y": 87.62
+     },
+     {
+      "type": "cone",
+      "x": 112.38,
+      "y": 41.9
+     },
+     {
+      "type": "cone",
+      "x": 112.38,
+      "y": 87.62
+     }
+    ],
+    "l": [
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 1,
+      "p": [
+       [
+        158.1,
+        76.19
+       ],
+       [
+        135.24,
+        64.76
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        116.19,
+        72.38
+       ],
+       [
+        116.19,
+        53.33
+       ]
+      ]
+     },
+     {
+      "k": "carry",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        116.19,
+        53.33
+       ],
+       [
+        127.62,
+        57.14
+       ],
+       [
+        137.14,
+        49.52
+       ]
+      ]
+     },
+     {
+      "k": "back",
+      "c": "#dc2626",
+      "s": 2,
+      "p": [
+       [
+        135.24,
+        64.76
+       ],
+       [
+        139.05,
+        57.14
+       ]
+      ]
+     },
+     {
+      "k": "carry",
+      "c": "#111827",
+      "s": 3,
+      "p": [
+       [
+        137.14,
+        49.52
+       ],
+       [
+        150.48,
+        45.71
+       ],
+       [
+        165.71,
+        49.52
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 3,
+      "p": [
+       [
+        139.05,
+        57.14
+       ],
+       [
+        154.29,
+        53.33
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample2",
+   "added": "2026-12-26",
+   "ages": [
+    "U10",
+    "U12",
+    "U14"
+   ],
+   "tags": [
+    "Rondos",
+    "Passing",
+    "Possession",
+    "Warm-up"
+   ],
+   "by": "",
+   "team": "",
+   "sig": "s2",
+   "d": {
+    "n": "Rondo 4 v 1",
+    "m": 10,
+    "t": "Four players on the outside of a 10 m square, one defender in the middle.\nKeep the ball with two touches (then one). Pass, move to give your teammate two options.\nIf the defender wins it, the player who lost it goes in.",
+    "v": "half",
+    "k": 1,
+    "o": [
+     {
+      "type": "disc",
+      "x": 148.57,
+      "y": 55.24
+     },
+     {
+      "type": "disc",
+      "x": 129.52,
+      "y": 55.24
+     },
+     {
+      "type": "disc",
+      "x": 129.52,
+      "y": 74.28
+     },
+     {
+      "type": "disc",
+      "x": 148.57,
+      "y": 74.28
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 1,
+      "team": "A",
+      "x": 139.05,
+      "y": 54.28
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 2,
+      "team": "A",
+      "x": 128.57,
+      "y": 64.76
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 3,
+      "team": "A",
+      "x": 139.05,
+      "y": 75.24
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 4,
+      "team": "A",
+      "x": 149.52,
+      "y": 64.76
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 1,
+      "team": "B",
+      "x": 139.05,
+      "y": 64.76
+     },
+     {
+      "type": "puck",
+      "x": 137.07,
+      "y": 56.26
+     }
+    ],
+    "l": [
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 1,
+      "p": [
+       [
+        139.05,
+        64.76
+       ],
+       [
+        135.24,
+        62.86
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        139.05,
+        54.28
+       ],
+       [
+        128.57,
+        64.76
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 2,
+      "p": [
+       [
+        135.24,
+        62.86
+       ],
+       [
+        142.86,
+        66.66
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        128.57,
+        64.76
+       ],
+       [
+        149.52,
+        64.76
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 3,
+      "p": [
+       [
+        142.86,
+        66.66
+       ],
+       [
+        140.95,
+        70.47
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 3,
+      "p": [
+       [
+        149.52,
+        64.76
+       ],
+       [
+        139.05,
+        75.24
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample3",
+   "added": "2026-12-25",
+   "ages": [
+    "U12",
+    "U14",
+    "U16+"
+   ],
+   "tags": [
+    "Crossing",
+    "Finishing"
+   ],
+   "by": "Coach Pat O.",
+   "team": "Sample team",
+   "sig": "s3",
+   "d": {
+    "n": "Crossing and finishing",
+    "m": 14,
+    "t": "A wide player dribbles down the line and crosses. Two runners attack the goal: one near post, one far post.\nCross early or from the byline, low and hard, or lofted to the back post.\nRunners: start wide, arrive late, attack the ball.",
+    "v": "half",
+    "k": 1,
+    "o": [
+     {
+      "type": "player",
+      "role": "W",
+      "num": 1,
+      "team": "A",
+      "x": 131.43,
+      "y": 11.43
+     },
+     {
+      "type": "puck",
+      "x": 133.41,
+      "y": 13.41
+     },
+     {
+      "type": "player",
+      "role": "F",
+      "num": 1,
+      "team": "A",
+      "x": 142.86,
+      "y": 53.33
+     },
+     {
+      "type": "player",
+      "role": "F",
+      "num": 2,
+      "team": "A",
+      "x": 142.86,
+      "y": 76.19
+     },
+     {
+      "type": "player",
+      "role": "W",
+      "num": 2,
+      "team": "A",
+      "x": 127.62,
+      "y": 7.62
+     },
+     {
+      "type": "player",
+      "role": "G",
+      "num": 1,
+      "team": "B",
+      "x": 198.1,
+      "y": 64.76
+     },
+     {
+      "type": "pucks",
+      "x": 127.62,
+      "y": 15.24
+     }
+    ],
+    "l": [
+     {
+      "k": "carry",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        131.43,
+        11.43
+       ],
+       [
+        158.1,
+        9.52
+       ],
+       [
+        180.95,
+        11.43
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#2563eb",
+      "s": 1,
+      "p": [
+       [
+        142.86,
+        53.33
+       ],
+       [
+        165.71,
+        53.33
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#2563eb",
+      "s": 1,
+      "p": [
+       [
+        142.86,
+        76.19
+       ],
+       [
+        165.71,
+        80
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#2563eb",
+      "s": 2,
+      "p": [
+       [
+        165.71,
+        53.33
+       ],
+       [
+        188.57,
+        59.05
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#2563eb",
+      "s": 2,
+      "p": [
+       [
+        165.71,
+        80
+       ],
+       [
+        184.76,
+        74.28
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        180.95,
+        11.43
+       ],
+       [
+        188.57,
+        59.05
+       ]
+      ]
+     },
+     {
+      "k": "shot",
+      "c": "#111827",
+      "s": 3,
+      "p": [
+       [
+        188.57,
+        59.05
+       ],
+       [
+        199.43,
+        67.81
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample4",
+   "added": "2026-12-24",
+   "ages": [
+    "U12",
+    "U14",
+    "U16+"
+   ],
+   "tags": [
+    "Pressing",
+    "Defending"
+   ],
+   "by": "Coach Jen K.",
+   "team": "Sample team",
+   "sig": "s4",
+   "pick": true,
+   "d": {
+    "n": "Press as a pair: pressure and cover",
+    "m": 12,
+    "t": "Two defenders against three attackers in a 25 × 20 m area. Attackers score by dribbling over the end line.\nThe nearest defender presses the ball; the second covers behind him at an angle.\nWhen the ball moves, they swap jobs. Talk: \"I've got ball!\", \"Cover!\"",
+    "v": "half",
+    "k": 1,
+    "o": [
+     {
+      "type": "player",
+      "role": "M",
+      "num": 1,
+      "team": "A",
+      "x": 123.81,
+      "y": 47.62
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 2,
+      "team": "A",
+      "x": 123.81,
+      "y": 81.9
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 3,
+      "team": "A",
+      "x": 116.19,
+      "y": 64.76
+     },
+     {
+      "type": "puck",
+      "x": 118.17,
+      "y": 66.74
+     },
+     {
+      "type": "player",
+      "role": "D",
+      "num": 1,
+      "team": "B",
+      "x": 142.86,
+      "y": 59.05
+     },
+     {
+      "type": "player",
+      "role": "D",
+      "num": 2,
+      "team": "B",
+      "x": 146.67,
+      "y": 76.19
+     },
+     {
+      "type": "cone",
+      "x": 112.38,
+      "y": 41.9
+     },
+     {
+      "type": "cone",
+      "x": 112.38,
+      "y": 87.62
+     },
+     {
+      "type": "cone",
+      "x": 158.1,
+      "y": 41.9
+     },
+     {
+      "type": "cone",
+      "x": 158.1,
+      "y": 87.62
+     }
+    ],
+    "l": [
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 1,
+      "p": [
+       [
+        146.67,
+        76.19
+       ],
+       [
+        131.43,
+        78.09
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 1,
+      "p": [
+       [
+        142.86,
+        59.05
+       ],
+       [
+        139.05,
+        68.57
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        116.19,
+        64.76
+       ],
+       [
+        123.81,
+        81.9
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 2,
+      "p": [
+       [
+        139.05,
+        68.57
+       ],
+       [
+        129.52,
+        51.43
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 2,
+      "p": [
+       [
+        131.43,
+        78.09
+       ],
+       [
+        137.14,
+        60.95
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        123.81,
+        81.9
+       ],
+       [
+        123.81,
+        47.62
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample5",
+   "added": "2026-12-23",
+   "ages": [
+    "U10",
+    "U12",
+    "U14",
+    "U16+"
+   ],
+   "tags": [
+    "Goalkeepers"
+   ],
+   "by": "Coach Lee W.",
+   "team": "Sample team",
+   "sig": "s5",
+   "d": {
+    "n": "Goalkeeper handling",
+    "m": 10,
+    "t": "A server 12 m out with a bag of balls. The keeper sets (feet shoulder-width, on the toes, hands ready) before every serve.\nCatch it at chest height (W-shape hands), scoop the low ones, then distribute: roll, throw or kick back.\nTen serves, then switch keepers.",
+    "v": "zone",
+    "k": 1,
+    "o": [
+     {
+      "type": "player",
+      "role": "G",
+      "num": 1,
+      "team": "A",
+      "x": 197.14,
+      "y": 64.76
+     },
+     {
+      "type": "coach",
+      "num": 1,
+      "x": 175.24,
+      "y": 64.76
+     },
+     {
+      "type": "puck",
+      "x": 176.38,
+      "y": 65.9
+     },
+     {
+      "type": "pucks",
+      "x": 173.33,
+      "y": 70.47
+     },
+     {
+      "type": "cone",
+      "x": 200,
+      "y": 57.79
+     },
+     {
+      "type": "cone",
+      "x": 200,
+      "y": 71.73
+     }
+    ],
+    "l": [
+     {
+      "k": "shot",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        175.24,
+        64.76
+       ],
+       [
+        197.14,
+        64.76
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        197.14,
+        64.76
+       ],
+       [
+        179.05,
+        57.14
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ ]
 }

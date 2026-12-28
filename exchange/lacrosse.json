@@ -1,7 +1,1043 @@
 {
  "v": 1,
  "sport": "lacrosse",
- "api": "https://drill-exchange.centerlinesportsapp.workers.dev",
- "updated": "2026-12-19T00:00:00.000Z",
- "drills": []
+ "api": "",
+ "updated": "2026-12-28T18:00:00.000Z",
+ "drills": [
+  {
+   "id": "sample0",
+   "added": "2026-12-28",
+   "ages": [
+    "U8",
+    "U10",
+    "U12"
+   ],
+   "tags": [
+    "Warm-up",
+    "Passing",
+    "Catching"
+   ],
+   "by": "Coach Kim S.",
+   "team": "Sample team",
+   "sig": "s0",
+   "d": {
+    "n": "Partner passing (quick sticks)",
+    "m": 8,
+    "t": "Partners 10 yards apart, one ball per pair.\nStick up by the ear, give a target, catch with soft hands and pass back.\nTen right-handed, ten left-handed, then quick sticks: catch and pass in one motion.",
+    "v": "half",
+    "k": 1,
+    "o": [
+     {
+      "type": "player",
+      "role": "M",
+      "num": 1,
+      "team": "A",
+      "x": 116.37,
+      "y": 27.28
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 2,
+      "team": "A",
+      "x": 134.55,
+      "y": 27.28
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 3,
+      "team": "A",
+      "x": 116.37,
+      "y": 54.55
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 4,
+      "team": "A",
+      "x": 134.55,
+      "y": 54.55
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 5,
+      "team": "A",
+      "x": 116.37,
+      "y": 81.82
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 6,
+      "team": "A",
+      "x": 134.55,
+      "y": 81.82
+     },
+     {
+      "type": "puck",
+      "x": 118.35,
+      "y": 29.26
+     },
+     {
+      "type": "puck",
+      "x": 118.35,
+      "y": 56.53
+     },
+     {
+      "type": "puck",
+      "x": 118.35,
+      "y": 83.8
+     }
+    ],
+    "l": [
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        116.37,
+        27.28
+       ],
+       [
+        134.55,
+        27.28
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        116.37,
+        54.55
+       ],
+       [
+        134.55,
+        54.55
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        116.37,
+        81.82
+       ],
+       [
+        134.55,
+        81.82
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        134.55,
+        27.28
+       ],
+       [
+        116.37,
+        27.28
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        134.55,
+        54.55
+       ],
+       [
+        116.37,
+        54.55
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        134.55,
+        81.82
+       ],
+       [
+        116.37,
+        81.82
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample1",
+   "added": "2026-12-27",
+   "ages": [
+    "U10",
+    "U12",
+    "U14"
+   ],
+   "tags": [
+    "Ground balls",
+    "1v1",
+    "Shooting"
+   ],
+   "by": "Coach Ray M.",
+   "team": "Sample team",
+   "sig": "s1",
+   "pick": true,
+   "d": {
+    "n": "Ground ball 1 v 1 to goal",
+    "m": 10,
+    "t": "The coach rolls a ball out between two players. Both go for it.\nBox out with the body, scoop through, then go to the goal and shoot.\nThe one who loses it plays defense.",
+    "v": "zone",
+    "k": 1,
+    "o": [
+     {
+      "type": "player",
+      "role": "M",
+      "num": 1,
+      "team": "A",
+      "x": 132.73,
+      "y": 45.46
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 1,
+      "team": "B",
+      "x": 132.73,
+      "y": 63.64
+     },
+     {
+      "type": "puck",
+      "x": 147.28,
+      "y": 54.55
+     },
+     {
+      "type": "coach",
+      "num": 1,
+      "x": 127.28,
+      "y": 54.55
+     },
+     {
+      "type": "player",
+      "role": "G",
+      "num": 1,
+      "team": "B",
+      "x": 169.82,
+      "y": 54.55
+     }
+    ],
+    "l": [
+     {
+      "k": "ground",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        132.73,
+        45.46
+       ],
+       [
+        146.55,
+        53.82
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 1,
+      "p": [
+       [
+        132.73,
+        63.64
+       ],
+       [
+        145.46,
+        57.46
+       ]
+      ]
+     },
+     {
+      "k": "carry",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        146.55,
+        53.82
+       ],
+       [
+        154.55,
+        49.1
+       ],
+       [
+        160,
+        45.46
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 2,
+      "p": [
+       [
+        145.46,
+        57.46
+       ],
+       [
+        156.37,
+        51.82
+       ]
+      ]
+     },
+     {
+      "k": "shot",
+      "c": "#111827",
+      "s": 3,
+      "p": [
+       [
+        160,
+        45.46
+       ],
+       [
+        172.09,
+        55.19
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample2",
+   "added": "2026-12-26",
+   "ages": [
+    "U12",
+    "U14"
+   ],
+   "tags": [
+    "Dodging",
+    "Midfield",
+    "Shooting"
+   ],
+   "by": "",
+   "team": "",
+   "sig": "s2",
+   "d": {
+    "n": "Split dodge past the dummy",
+    "m": 8,
+    "t": "A defender dummy (or a cone) 15 yards out. Carry at it right-handed, plant, and pull the stick across to the left hand.\nKeep the stick protected next to the face; explode past and shoot.\nThen do it the other way.",
+    "v": "zone",
+    "k": 1,
+    "o": [
+     {
+      "type": "player",
+      "role": "M",
+      "num": 1,
+      "team": "A",
+      "x": 134.55,
+      "y": 38.19
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 2,
+      "team": "A",
+      "x": 130.91,
+      "y": 34.55
+     },
+     {
+      "type": "puck",
+      "x": 136.53,
+      "y": 40.17
+     },
+     {
+      "type": "dummy",
+      "x": 147.28,
+      "y": 43.64
+     },
+     {
+      "type": "player",
+      "role": "G",
+      "num": 1,
+      "team": "B",
+      "x": 169.82,
+      "y": 54.55
+     }
+    ],
+    "l": [
+     {
+      "k": "carry",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        134.55,
+        38.19
+       ],
+       [
+        143.64,
+        40.91
+       ]
+      ]
+     },
+     {
+      "k": "dodge",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        143.64,
+        40.91
+       ],
+       [
+        146.37,
+        46.37
+       ],
+       [
+        152.73,
+        49.1
+       ]
+      ]
+     },
+     {
+      "k": "shot",
+      "c": "#111827",
+      "s": 3,
+      "p": [
+       [
+        152.73,
+        49.1
+       ],
+       [
+        172.09,
+        55.19
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample3",
+   "added": "2026-12-25",
+   "ages": [
+    "U10",
+    "U12",
+    "U14"
+   ],
+   "tags": [
+    "Fast break",
+    "Team"
+   ],
+   "by": "Coach Pat O.",
+   "team": "Sample team",
+   "sig": "s3",
+   "d": {
+    "n": "3 v 2 triangle",
+    "m": 10,
+    "t": "Three attackers, two defenders in a stack (top and crease).\nDraw the top defender, pass to the side, then move it across before the crease defender recovers.\nDefense: point man takes the ball, the crease man takes the first pass.",
+    "v": "zone",
+    "k": 1,
+    "o": [
+     {
+      "type": "player",
+      "role": "M",
+      "num": 1,
+      "team": "A",
+      "x": 141.82,
+      "y": 54.55
+     },
+     {
+      "type": "player",
+      "role": "A",
+      "num": 1,
+      "team": "A",
+      "x": 154.55,
+      "y": 40
+     },
+     {
+      "type": "player",
+      "role": "A",
+      "num": 2,
+      "team": "A",
+      "x": 154.55,
+      "y": 69.1
+     },
+     {
+      "type": "player",
+      "role": "D",
+      "num": 1,
+      "team": "B",
+      "x": 156.37,
+      "y": 54.55
+     },
+     {
+      "type": "player",
+      "role": "D",
+      "num": 2,
+      "team": "B",
+      "x": 165.46,
+      "y": 54.55
+     },
+     {
+      "type": "puck",
+      "x": 143.8,
+      "y": 56.53
+     },
+     {
+      "type": "player",
+      "role": "G",
+      "num": 1,
+      "team": "B",
+      "x": 169.82,
+      "y": 54.55
+     }
+    ],
+    "l": [
+     {
+      "k": "carry",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        141.82,
+        54.55
+       ],
+       [
+        150.91,
+        52.73
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 1,
+      "p": [
+       [
+        156.37,
+        54.55
+       ],
+       [
+        153.64,
+        51.82
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 2,
+      "p": [
+       [
+        165.46,
+        54.55
+       ],
+       [
+        161.82,
+        47.28
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        150.91,
+        52.73
+       ],
+       [
+        154.55,
+        40
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 3,
+      "p": [
+       [
+        154.55,
+        40
+       ],
+       [
+        154.55,
+        69.1
+       ]
+      ]
+     },
+     {
+      "k": "shot",
+      "c": "#111827",
+      "s": 4,
+      "p": [
+       [
+        154.55,
+        69.1
+       ],
+       [
+        172.09,
+        55.19
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample4",
+   "added": "2026-12-24",
+   "ages": [
+    "U12",
+    "U14"
+   ],
+   "tags": [
+    "Faceoffs",
+    "Ground balls"
+   ],
+   "by": "Coach Jen K.",
+   "team": "Sample team",
+   "sig": "s4",
+   "pick": true,
+   "d": {
+    "n": "Faceoff and wing play",
+    "m": 10,
+    "t": "A faceoff at the X with both wings.\nThe FOGO clamps and pops it to his wing; the wing runs through the ground ball and carries it up the field.\nRotate: every middie takes a turn on the wing.",
+    "v": "half",
+    "k": 1,
+    "o": [
+     {
+      "type": "player",
+      "role": "FOGO",
+      "num": 1,
+      "team": "A",
+      "x": 98.55,
+      "y": 54.55
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 1,
+      "team": "A",
+      "x": 98.55,
+      "y": 18.19
+     },
+     {
+      "type": "player",
+      "role": "LSM",
+      "num": 1,
+      "team": "A",
+      "x": 98.55,
+      "y": 90.91
+     },
+     {
+      "type": "player",
+      "role": "FOGO",
+      "num": 1,
+      "team": "B",
+      "x": 101.46,
+      "y": 54.55
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 1,
+      "team": "B",
+      "x": 101.46,
+      "y": 18.19
+     },
+     {
+      "type": "player",
+      "role": "LSM",
+      "num": 1,
+      "team": "B",
+      "x": 101.46,
+      "y": 90.91
+     },
+     {
+      "type": "puck",
+      "x": 100,
+      "y": 54.55
+     },
+     {
+      "type": "coach",
+      "num": 1,
+      "x": 105.46,
+      "y": 10.91
+     }
+    ],
+    "l": [
+     {
+      "k": "skate",
+      "c": "#2563eb",
+      "s": 1,
+      "p": [
+       [
+        98.55,
+        18.19
+       ],
+       [
+        97.28,
+        40
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 1,
+      "p": [
+       [
+        101.46,
+        18.19
+       ],
+       [
+        101.82,
+        32.73
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 1,
+      "p": [
+       [
+        101.46,
+        90.91
+       ],
+       [
+        101.82,
+        76.37
+       ]
+      ]
+     },
+     {
+      "k": "pass",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        98.55,
+        54.55
+       ],
+       [
+        97.28,
+        45.46
+       ]
+      ]
+     },
+     {
+      "k": "ground",
+      "c": "#111827",
+      "s": 2,
+      "p": [
+       [
+        97.28,
+        40
+       ],
+       [
+        97.28,
+        44.55
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 2,
+      "p": [
+       [
+        101.82,
+        32.73
+       ],
+       [
+        100.91,
+        41.82
+       ]
+      ]
+     },
+     {
+      "k": "carry",
+      "c": "#111827",
+      "s": 3,
+      "p": [
+       [
+        97.28,
+        44.55
+       ],
+       [
+        112.73,
+        38.19
+       ],
+       [
+        129.09,
+        34.55
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#2563eb",
+      "s": 3,
+      "p": [
+       [
+        98.55,
+        54.55
+       ],
+       [
+        110.91,
+        49.1
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample5",
+   "added": "2026-12-23",
+   "ages": [
+    "U8",
+    "U10"
+   ],
+   "tags": [
+    "Fun",
+    "Cradling",
+    "Warm-up"
+   ],
+   "by": "Coach Lee W.",
+   "team": "Sample team",
+   "sig": "s5",
+   "d": {
+    "n": "Sharks and minnows (cradling)",
+    "m": 7,
+    "t": "Minnows each have a ball and cradle from one line to the other. Sharks (no ball) try to tag them or knock the ball loose with a gentle stick check.\nCaught minnows become sharks.\nKeep the stick close to the body and the head up.",
+    "v": "half",
+    "k": 1,
+    "o": [
+     {
+      "type": "player",
+      "role": "M",
+      "num": 1,
+      "team": "A",
+      "x": 110.91,
+      "y": 27.28
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 2,
+      "team": "A",
+      "x": 110.91,
+      "y": 45.46
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 3,
+      "team": "A",
+      "x": 110.91,
+      "y": 63.64
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 4,
+      "team": "A",
+      "x": 110.91,
+      "y": 81.82
+     },
+     {
+      "type": "puck",
+      "x": 112.89,
+      "y": 29.26
+     },
+     {
+      "type": "puck",
+      "x": 112.89,
+      "y": 47.44
+     },
+     {
+      "type": "puck",
+      "x": 112.89,
+      "y": 65.62
+     },
+     {
+      "type": "puck",
+      "x": 112.89,
+      "y": 83.8
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 1,
+      "team": "B",
+      "x": 129.09,
+      "y": 40
+     },
+     {
+      "type": "player",
+      "role": "M",
+      "num": 2,
+      "team": "B",
+      "x": 129.09,
+      "y": 69.1
+     },
+     {
+      "type": "cone",
+      "x": 107.28,
+      "y": 18.19
+     },
+     {
+      "type": "cone",
+      "x": 107.28,
+      "y": 90.91
+     },
+     {
+      "type": "cone",
+      "x": 150.91,
+      "y": 18.19
+     },
+     {
+      "type": "cone",
+      "x": 150.91,
+      "y": 90.91
+     }
+    ],
+    "l": [
+     {
+      "k": "carry",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        110.91,
+        27.28
+       ],
+       [
+        129.09,
+        23.64
+       ],
+       [
+        149.09,
+        29.1
+       ]
+      ]
+     },
+     {
+      "k": "carry",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        110.91,
+        45.46
+       ],
+       [
+        127.28,
+        50.91
+       ],
+       [
+        149.09,
+        41.82
+       ]
+      ]
+     },
+     {
+      "k": "carry",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        110.91,
+        63.64
+       ],
+       [
+        125.46,
+        58.19
+       ],
+       [
+        149.09,
+        67.28
+       ]
+      ]
+     },
+     {
+      "k": "carry",
+      "c": "#111827",
+      "s": 1,
+      "p": [
+       [
+        110.91,
+        81.82
+       ],
+       [
+        129.09,
+        85.46
+       ],
+       [
+        149.09,
+        81.82
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 1,
+      "p": [
+       [
+        129.09,
+        40
+       ],
+       [
+        132.73,
+        47.28
+       ]
+      ]
+     },
+     {
+      "k": "skate",
+      "c": "#dc2626",
+      "s": 1,
+      "p": [
+       [
+        129.09,
+        69.1
+       ],
+       [
+        134.55,
+        72.73
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ ]
 }
