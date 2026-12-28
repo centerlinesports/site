@@ -617,6 +617,28 @@ Each drill shows when it was last run and how many times (counted when you move 
 
 Changing a drill in a plan doesn't change the library copy, and the other way around. **Delete** removes a drill from the library only.
 
+### 🌐 Drill exchange: drills other coaches shared
+The **🌐 Exchange** tab in the library holds drills that coaches everywhere have shared, free. No account is needed. Each sport has its own exchange, so here you only see soccer drills.
+
+**Copy a drill**
+1. Tap **📚 Library → 🌐 Exchange** (or **⋯ → Share a drill → 🌐 Drill exchange**).
+2. Search, or pick an **age group** and a **skill**. **⭐ Coach picks** shows the ones we recommend.
+3. Tap a drill to see it bigger, with its notes and who shared it.
+4. Tap **＋ Add to** your plan, **📚 Add to my library**, or **New plan**. You get your own copy to change as you like; its notes say where it came from.
+
+The exchange needs the internet the first time. After that the last copy you saw opens offline too. **↻ Reload the list** at the bottom fetches the newest drills.
+
+**Share one of yours**
+1. Open the drill, then in the Plans panel tap its **› → More for this drill → 🌐 Share to exchange** (or **⋯ → Share a drill → 📤 Share to the exchange**).
+2. Check the name and the notes (what it teaches and how to run it), and tap the age groups and skills it fits.
+3. Add your name and team if you'd like them shown (both optional).
+4. Tick the box to confirm it's your own drill and OK to list for free, then tap **Share**.
+
+It goes live right away; other devices see it within a minute or two. Only the drill itself is shared: never your plans, roster or player names. Please leave out web links, email addresses and players' names (links and emails are refused). Each device can share a few drills an hour.
+
+**Report a problem**
+On any exchange drill, tap **⚑ Report a problem with this drill** and pick a reason. A drill that several coaches report is hidden until Center Line Sports looks at it.
+
 The library and your plan templates are included in **Export all plans**, so they move to other devices with your backup.
 
 ---
@@ -816,7 +838,7 @@ The app can show less, so new coaches aren't swamped. Pick a level and the menus
 | Level | Who it's for | What shows |
 |---|---|---|
 | **🟢 Rookie** | Parent volunteers and first-time coaches | Draw players and lines, ▶︎ play them, plans, 📚 drill library, ⭐ starter drills, templates and ready-made practices, ▶︎ Run practice, 🖨 print and PDF, 🔗 share links, 💾 backup |
-| **🔵 Coach** | Most team coaches | Everything in Rookie, plus ✨ AI tools, 🏟 bench mode, the ⚽ Playbook tab with its 📚 Play pack, stations, 👥 Team roster and attendance, 👪 parent & player link, 🔄 sync, game-style highlights and 🔒 Lock |
+| **🔵 Coach** | Most team coaches | Everything in Rookie, plus ✨ AI tools, 🏟 bench mode, 🌐 drill exchange, the ⚽ Playbook tab with its 📚 Play pack, stations, 👥 Team roster and attendance, 👪 parent & player link, 🔄 sync, game-style highlights and 🔒 Lock |
 | **🟣 Pro** | Club directors and power users | Everything, including 🎬 animation video, every field style and the print style, and 🟣 AI with your Claude app (no key) |
 
 - **The first time the app opens** it asks which level you want, once per device. Tap **Rookie**, **Coach** or **Pro** to see what each shows, then tap **Start with …**. If you close it without picking, a device that already had plans keeps everything (🟣 Pro) and a new one starts on 🔵 Coach.

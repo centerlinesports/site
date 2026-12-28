@@ -33,7 +33,7 @@ const EX_ME='cls.exchange.me';                  // the name and team a coach sha
 const EX_ADMIN='cls.exchange.admin';            // the admin's GitHub token (this device only)
 const EX_AGES=['U8','U10','U12','U14','U16+','Adult'];
 const EX_PAGE=24;
-const exSkills=()=>TAG_PRESETS.filter(t=>!/^U\d|^Adult|^Full |^Half |ice$|field$/i.test(t));
+const exSkills=()=>TAG_PRESETS.filter(t=>!/^U\d|^Adult|^Full |^Half /i.test(t));
 const EX_AREA=SPORT.viewNames||{full:'Full '+TERM.area,half:'Half '+TERM.area,zone:'Zone',halfL:'Half '+TERM.area,zoneL:'Zone'};
 // Where the list is: beside the built app it is ../exchange/, beside src/app.html ../../exchange/;
 // opened from a file on the computer, the live site's copy.
