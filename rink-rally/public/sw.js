@@ -1,7 +1,7 @@
 // Service worker: lets Rink Rally open from the Home Screen even on a shaky
 // connection. Network first, so an update shows up right away; the cache is only
 // a fallback. CACHE must match VERSION in src/version.js (a test checks it).
-const CACHE = 'rr-1.14.0';
+const CACHE = 'rr-1.14.1';
 const SHELL = [
   './',
   'index.html',

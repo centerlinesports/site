@@ -99,7 +99,18 @@
         color: #fff;
         cursor: pointer;
       }
+      .legal {
+        padding: 1rem;
+        text-align: center;
+        font-size: 0.8rem;
+      }
+      .legal a {
+        color: inherit;
+      }
       @media print {
+        .legal {
+          display: none;
+        }
         body {
           background: #fff;
         }
@@ -129,6 +140,7 @@
       </ol>
       <p class="foot">Free · no ads · no account · centerlinesports.app</p>
     </main>
+    <footer class="legal">© 2026 Apex Foundry Works. All rights reserved. · <a href="https://apexfoundryworks.com/terms/" target="_blank" rel="noopener">Terms</a> · <a href="https://apexfoundryworks.com/terms/#privacy" target="_blank" rel="noopener">Privacy</a></footer>
     <script type="module">
       import { MODE } from './transport.js';
       const q = new URLSearchParams(location.search);

@@ -83,9 +83,10 @@ function layout() {
   const w = Math.round(viewport.w * 0.3);
   const h = Math.round((w * 9) / 16);
   const margin = Math.round(viewport.w * 0.015);
+  const legalHeight = Math.round(document.querySelector('.legal').getBoundingClientRect().height); // the cam sits above the copyright line
   // Solo puts touch pads in both bottom corners, so the driver cam sits between them.
   const soloLayout = new URLSearchParams(location.search).has('solo');
-  pip = { x: soloLayout ? Math.round((viewport.w - w) / 2) : viewport.w - w - margin, y: margin, w, h }; // y measured from the bottom (WebGL)
+  pip = { x: soloLayout ? Math.round((viewport.w - w) / 2) : viewport.w - w - margin, y: Math.max(margin, legalHeight + 6), w, h }; // y measured from the bottom (WebGL)
   const frame = $('pip-frame');
   Object.assign(frame.style, { left: `${pip.x - 4}px`, bottom: `${pip.y - 4}px`, width: `${w + 8}px`, height: `${h + 8}px` });
 }
@@ -836,12 +837,17 @@ $('fs-btn').addEventListener('click', toggleFullscreen);
 // The lobby leaves room for the button bar at the bottom (its height changes
 // with screen size, wrapping and Bigger controls), so measure it.
 const toolbar = document.querySelector('.host-buttons');
+const legal = document.querySelector('.legal');
 function measureToolbar() {
+  // The copyright line sits at the very bottom; the buttons go just above it.
+  document.documentElement.style.setProperty('--legal-space', `${Math.round(innerHeight - legal.getBoundingClientRect().top)}px`);
   const r = toolbar.getBoundingClientRect();
   const space = r.height ? innerHeight - r.top + 8 : 0;
   document.documentElement.style.setProperty('--toolbar-space', `${Math.round(space)}px`);
 }
-new ResizeObserver(measureToolbar).observe(toolbar);
+const toolbarSizes = new ResizeObserver(measureToolbar);
+toolbarSizes.observe(toolbar);
+toolbarSizes.observe(legal);
 addEventListener('resize', measureToolbar);
 measureToolbar();
 

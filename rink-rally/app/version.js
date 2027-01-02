@@ -1,9 +1,15 @@
 // The app's version and what changed in each one. The newest version goes first.
 // The big screen and the phones show a "What's new" popup once per version
 // (public/whatsnew.js), and the Help page lists the whole history.
-export const VERSION = '1.14.0';
+export const VERSION = '1.14.1';
 
 export const CHANGES = [
+  {
+    version: '1.14.1',
+    date: '2027-01-01',
+    title: 'Terms and Privacy on every screen',
+    items: ['Every screen now has a line at the bottom with the copyright and links to the Terms and Privacy pages.'],
+  },
   {
     version: '1.14.0',
     date: '2026-12-23',

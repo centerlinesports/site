@@ -168,6 +168,7 @@ Every game mode, power-ups and Clean the ice work on every track.
 ## Privacy and stats
 
 - GoatCounter counts (page and track only, nothing stored on the device, nothing personal, Do Not Track respected). Turn them off for the whole site on the [Privacy page](https://centerlinesports.app/privacy/#counts).
+- Every screen has a copyright line at the bottom with links to **Terms** and **Privacy** on apexfoundryworks.com. The links are off while you drive on a phone or in solo, so a slipped thumb can't leave the race.
 
 ## Install as an app
 

@@ -222,6 +222,7 @@ How it works: `public/tilt.js` turns Safari's `deviceorientation` angles (beta, 
 
 ## Version, Help and What's new
 
+- **Copyright line:** `<footer class="legal">` is in `host.html`, `help.html`, `poster.html` and each phone screen in `play.html`; the start page has it in `.landing-foot`. The links go to apexfoundryworks.com. On the big screen `host.js` measures it into `--legal-space`, and the buttons and panels sit above it. On the phone's race screen, and in solo races, its links ignore taps.
 - **Version:** `src/version.js` holds `VERSION` and `CHANGES` (newest first: version, date, title, items). `package.json` carries the same version; `test/version.test.js` fails if they drift.
 - **Help:** `public/help.html` is the in-game guide. The big screen and phones open it in a full-screen frame over the game (`public/whatsnew.js` `openHelp`), so a phone stays connected to the race. `HOW-TO-USE.md` is the same guide for GitHub.
 - **What's new:** `public/whatsnew.js` compares `VERSION` with localStorage `zr-seen-version` on each device and shows the unseen `CHANGES` once, then saves the version. A first visit sees just the newest entry.
