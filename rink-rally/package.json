@@ -1,6 +1,6 @@
 {
   "name": "rink-rally",
-  "version": "1.14.0",
+  "version": "1.14.1",
   "private": true,
   "description": "Party race game: phones steer numbered ice resurfacers on a big-screen ice rink.",
   "type": "module",

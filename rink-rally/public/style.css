@@ -417,7 +417,7 @@ input {
 
 .host-buttons {
   position: fixed;
-  bottom: max(1vh, env(safe-area-inset-bottom));
+  bottom: var(--legal-space, 4vh);
   left: max(1.5vw, env(safe-area-inset-left));
   display: flex;
   gap: 0.6vw;
@@ -1012,7 +1012,7 @@ body.rot-ccw .race-screen {
 
 .host .version-tag {
   position: fixed;
-  bottom: max(1vh, env(safe-area-inset-bottom));
+  bottom: var(--legal-space, 4vh);
   right: max(1.5vw, env(safe-area-inset-right));
   font-size: max(11px, 1.3vh);
   z-index: 5;
@@ -1547,7 +1547,7 @@ body.solo.racing .solo-pads {
   position: fixed;
   left: 0;
   right: 0;
-  bottom: max(5vh, env(safe-area-inset-bottom));
+  bottom: max(5vh, calc(var(--legal-space, 4vh) + 4px));
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
@@ -1951,4 +1951,71 @@ body.watching #coach-btn {
     bottom: calc(var(--toolbar-space, 8vh) - 4px);
     right: max(2vw, env(safe-area-inset-right));
   }
+}
+
+/* ---------- Copyright, Terms and Privacy line on every screen (v1.14.1) ---------- */
+
+.legal {
+  flex: none;
+  text-align: center;
+  font-size: 0.72rem;
+  line-height: 1.35;
+  color: #b9cde8;
+}
+
+.legal a {
+  color: #9cc8ff;
+}
+
+/* Big screen: along the bottom edge, under the buttons. host.js measures it into --legal-space. */
+.host .legal {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 5;
+  padding: 3px max(1rem, env(safe-area-inset-right)) max(3px, env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
+  font-size: max(11px, 1.3vh);
+  background: rgba(11, 31, 58, 0.85);
+}
+
+#results {
+  box-sizing: border-box;
+  padding-bottom: var(--legal-space, 4vh);
+}
+
+#results .results-card {
+  max-height: 100%;
+}
+
+/* Phone: the last thing on each screen. */
+.screen:not(.race-screen) {
+  overflow-y: auto; /* small or sideways phones scroll down to it */
+  touch-action: pan-y;
+}
+
+.result-screen {
+  justify-content: safe center;
+}
+
+.screen .legal {
+  padding-top: 0.5rem;
+}
+
+/* While driving, the links don't react, so a thumb that slips off a pedal can't leave the race. */
+body.solo.racing .legal {
+  pointer-events: none;
+}
+
+.race-screen .controls {
+  padding-bottom: 0.4rem;
+}
+
+.race-screen .legal {
+  padding: 0 max(env(safe-area-inset-right), 1rem) max(env(safe-area-inset-bottom), 0.4rem) max(env(safe-area-inset-left), 1rem);
+  pointer-events: none;
+}
+
+.help .legal {
+  margin-top: 2.5rem;
 }
