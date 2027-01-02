@@ -3,10 +3,17 @@ Copyright (c) 2026 Kurt Crockett, doing business as Center Line Sports
 
 This repository and the website it serves (https://centerlinesports.app),
 including the practice planners (hockey, soccer, football, basketball,
-lacrosse, volleyball, baseball), Rink Rally, their source code,
-built files, drill libraries, playbooks, text, graphics, logos, icons,
-screenshots and documentation (together, the "Software"), are proprietary to
-Center Line Sports.
+lacrosse, volleyball, baseball), their source code, built files, drill
+libraries, playbooks, text, graphics, logos, icons, screenshots and
+documentation (together, the "Software"), are proprietary to Center Line
+Sports.
+
+Rink Rally, the game at https://centerlinesports.app/rink-rally/ and in this
+repository's "rink-rally" folder, is part of Apex Foundry Works, another name
+Kurt Crockett uses for his apps. Copyright (c) 2026 Apex Foundry Works. All
+rights reserved. This license covers Rink Rally too: for that game, read
+"Center Line Sports" below as "Apex Foundry Works". Its terms of use are at
+https://apexfoundryworks.com/terms/.
 
 The source is publicly visible so the site can be hosted. Being able to see,
 download or save it does not give you any right to use it beyond what is
